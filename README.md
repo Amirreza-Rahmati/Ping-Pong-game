@@ -4,17 +4,8 @@ A simple two-player Ping Pong game built with Pygame.
 
 ---
 
-## ⚙️ Prerequisites
-**Open .exe file, Play and fun !**
-
----
-
 ## 📥 Installation & Run
-1. Download the `Game.py` file.
-2. Run it in your terminal:
-```bash
-python Game.py
-```
+Open .exe file and Play !
 
 ---
 
